@@ -7,7 +7,7 @@
 [![Email](https://img.shields.io/badge/Email-julianer2002@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:julianer2002@gmail.com)
 [![AWS](https://img.shields.io/badge/AWS_Academy-Data_Engineering-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/go/UGp1CUEB)
 
-**Open to collaborations and project work** · ML/AI engineering, data and software · Bogotá or remote
+**Process & AI Intern at Bexa LATAM** · final-semester CS & AI student · ML/AI engineering, data and software · Bogotá
 
 </div>
 
@@ -110,6 +110,6 @@ One local workspace for <b>Claude Code, OpenCode and Hermes Agent</b>, built on 
 <div align="center">
 <br/>
 
-**Open to collaborations and project work.** The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/) or [email](mailto:julianer2002@gmail.com).
+The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/) or [email](mailto:julianer2002@gmail.com).
 
 </div>
