@@ -1,4 +1,4 @@
-<a href="https://julian-rincon.github.io"><img src="assets/banner.jpg" alt="Julian Rincón — ML/AI Engineering & Data. Demos impress once. I build systems that keep running." width="100%"></a>
+<a href="https://julian-rincon.github.io"><img src="assets/banner.jpg" alt="Julian Rincón · ML/AI Engineering & Data. Demos impress once. I build systems that keep running." width="100%"></a>
 
 <div align="center">
 
@@ -7,7 +7,7 @@
 [![Email](https://img.shields.io/badge/Email-julianer2002@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:julianer2002@gmail.com)
 [![AWS](https://img.shields.io/badge/AWS_Academy-Data_Engineering-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://www.credly.com/go/UGp1CUEB)
 
-**Open to a six-month internship, January – June 2027** · ML/AI engineering, data science, data analytics or software · Bogotá or remote
+**Open to collaborations and project work** · ML/AI engineering, data and software · Bogotá or remote
 
 </div>
 
@@ -33,7 +33,7 @@ julian = {
 
 ## Featured
 
-### [SAVI — Autonomous Real-Estate Valuation Agent](https://github.com/Julian-Rincon/ames-housing-ml)
+### [SAVI: Autonomous Real-Estate Valuation Agent](https://github.com/Julian-Rincon/ames-housing-ml)
 
 [![SAVI](assets/projects/savi.jpg)](https://github.com/Julian-Rincon/ames-housing-ml)
 
@@ -43,7 +43,7 @@ An automated valuation model predicts a house price; SAVI decides **when a lende
 - **Results, reported honestly:** XGBoost with 5-fold out-of-fold **R²(log) 0.921, MAPE 7.8 %**; test reported once with bootstrap 95 % CIs. The Double DQN overfits and no rule beats Value Iteration significantly, and the README says so.
 - **Engineering:** event-driven AWS pipeline (S3 → Lambda → EC2 → SageMaker), a RAG agent with 8 tools, 197 tests and CI. A full run costs **under US$0.05**.
 
-[Live demo](https://julianrincon-savi-agent.static.hf.space/) · [Repository](https://github.com/Julian-Rincon/ames-housing-ml) · v1–v2 with Valeria Larea, Nicolás Garzón and Juan Niño
+[Live demo](https://julianrincon-savi-agent.static.hf.space/) · [Repository](https://github.com/Julian-Rincon/ames-housing-ml) · v1 and v2 with Valeria Larea, Nicolás Garzón and Juan Niño
 
 ### AI systems I use every day
 
@@ -52,7 +52,7 @@ An automated valuation model predicts a house price; SAVI decides **when a lende
 <td width="50%" valign="top">
 <a href="https://github.com/Julian-Rincon/NEXUS-Public"><img src="assets/projects/nexus.jpg" alt="NEXUS"></a>
 <b><a href="https://github.com/Julian-Rincon/NEXUS-Public">NEXUS v2</a></b> · <code>Active</code><br/>
-My personal AI assistant, a layer on top of Phantom (~22,000 lines of Python, 1,963 tests, no root access). Daily briefing, push-to-talk voice, a local meeting listener that transcribes calls on the GPU, direct calendar, Gmail and Drive tools that never send on their own, memory shared by every agent, and a copilot that fixes failing tests in a worktree and merges only after review. Rebuilt from a ~47,000-line v1 monolith.
+My personal AI assistant, a layer on top of Phantom (~34,000 lines of Python, 3,012 tests, no root access). Daily briefing, push-to-talk voice, a local meeting listener that transcribes calls on the GPU, direct calendar, Gmail and Drive tools that never send on their own, memory shared by every agent, and a copilot that fixes failing tests in a worktree and merges only after review. Rebuilt from a ~47,000-line v1 monolith.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Julian-Rincon/phantom"><img src="assets/projects/phantom.jpg" alt="Phantom"></a>
@@ -102,14 +102,14 @@ One local workspace for <b>Claude Code, OpenCode and Hermes Agent</b>, built on 
 
 ## Recognition & education
 
-- **USABOT Robotics Challenge, 1st place overall (Nov 2025)** — led hardware design (3D prototype, ultrasonic water-level sensing, valve control) and the go-to-market pitch for an automatic irrigation system.
-- **[Wisibilízalas](https://sites.google.com/view/warmitics), Pompeu Fabra University, 1st place (2019)** — technical PM and frontend lead of WarmiTics, a platform on women leaders in STEM; won at 17 against teams from Latin America and Europe.
-- **B.Sc. Computer Science & AI**, Universidad Sergio Arboleda, 2022 – present · GPA 4.04/5.0, last three semesters above 4.5
-- AWS Academy Graduate — Data Engineering (2026) · iTEP English B2, Listening C1 (2025) · Oracle Academy SQL and Database Design (2024)
+- **USABOT Robotics Challenge, 1st place overall (Nov 2025):** led hardware design (3D prototype, ultrasonic water-level sensing, valve control) and the go-to-market pitch for an automatic irrigation system.
+- **[Wisibilízalas](https://sites.google.com/view/warmitics), Pompeu Fabra University, 1st place (2019):** technical PM and frontend lead of WarmiTics, a platform on women leaders in STEM; won at 17 against teams from Latin America and Europe.
+- **B.Sc. Computer Science & AI**, Universidad Sergio Arboleda, 2022 to present · GPA 4.04/5.0, last three semesters above 4.5
+- AWS Academy Graduate, Data Engineering (2026) · iTEP English B2, Listening C1 (2025) · Oracle Academy SQL and Database Design (2024)
 
 <div align="center">
 <br/>
 
-**Looking for an internship January – June 2027.** The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/) or [email](mailto:julianer2002@gmail.com).
+**Open to collaborations and project work.** The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/) or [email](mailto:julianer2002@gmail.com).
 
 </div>
