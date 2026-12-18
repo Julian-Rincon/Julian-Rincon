@@ -52,7 +52,7 @@ An automated valuation model predicts a house price; SAVI decides **when a lende
 <td width="50%" valign="top">
 <a href="https://github.com/Julian-Rincon/NEXUS-Public"><img src="assets/projects/nexus.jpg" alt="NEXUS"></a>
 <b><a href="https://github.com/Julian-Rincon/NEXUS-Public">NEXUS v2</a></b> · <code>Active</code><br/>
-My personal AI assistant, a layer on top of Phantom (~34,000 lines of Python, 3,012 tests, no root access). Daily briefing, push-to-talk voice, a local meeting listener that transcribes calls on the GPU, direct calendar, Gmail and Drive tools that never send on their own, memory shared by every agent, and a copilot that fixes failing tests in a worktree and merges only after review. Rebuilt from a ~47,000-line v1 monolith.
+My personal AI assistant, a layer on top of Phantom (~33,000 lines of Python, 2,977 tests, no root access). Daily briefing, push-to-talk voice, a local meeting listener that transcribes calls on the GPU, direct calendar, Gmail and Drive tools that never send on their own, memory shared by every agent, and a copilot that fixes failing tests in a worktree and merges only after review. Rebuilt from a ~47,000-line v1 monolith.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Julian-Rincon/phantom"><img src="assets/projects/phantom.jpg" alt="Phantom"></a>
